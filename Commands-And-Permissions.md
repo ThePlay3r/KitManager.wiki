@@ -14,8 +14,8 @@
 
 ----
 # Player Commands
+**Permission**: `kitmanager.use` (Without this none can be used.)
 These command are intended to be used by players. <br>
-Player needs to have permission `kitmanager.use` to use any of these.
 
 ----
 #### `/kit help`
