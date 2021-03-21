@@ -34,6 +34,7 @@ Feel free to create a new [`issue`](https://github.com/ThePlay3r/KitManager/issu
 <details>
  <summary>📁 Configuration</summary>
 
-**|** [`Default Configuration`](https://github.com/ThePlay3r/ServerCore/blob/master/src/main/resources/config.yml) <br>
+**|** [`Default Configuration`](https://github.com/ThePlay3r/KitManager/blob/master/src/main/resources/config.yml) <br>
 **|** [`General Usage`](https://github.com/ThePlay3r/PLJRApi/wiki/Configuration-Usage)
+**|** [`Placeholders`](https://github.com/ThePlay3r/KitManager/wiki/Placeholders)
 </details>
